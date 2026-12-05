@@ -7,7 +7,7 @@
     "Blocks.Deco",
     "Furniture.Furniture"
   ],
-  "PlayerAnimationsId": "Item",
+  "PlayerAnimationsId": "Block",
   "MaxStack": 100,
   "Set": "Furniture_Misc",
   "Model": "Items/Blocks/Cushions/Cushion.blockymodel",

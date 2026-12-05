@@ -14,7 +14,6 @@ import com.oruuke.pillow.modules.entity.condition.IsConnectedCondition;
 import com.oruuke.pillow.builtin.HexcodeBuiltin;
 import com.oruuke.pillow.interactions.ApplyEffectRandomModelInteraction;
 import com.oruuke.pillow.interactions.DropItemInteraction;
-import com.oruuke.pillow.interactions.SummonInteraction;
 import com.oruuke.pillow.systems.PlushieBlockSnapSystem;
 import com.oruuke.pillow.systems.PlushieHandGlowSystem;
 import com.oruuke.pillow.systems.PlushieMovementSystem;
@@ -72,7 +71,6 @@ public class PillowsNPlushies extends JavaPlugin {
 
     private void registerInteractions() {
         this.getCodecRegistry(Interaction.CODEC).register("Pillow:DropItem", DropItemInteraction.class, DropItemInteraction.CODEC);
-        this.getCodecRegistry(Interaction.CODEC).register("Pillow:Summon", SummonInteraction.class, SummonInteraction.CODEC);
         this.getCodecRegistry(Interaction.CODEC).register("Pillow:ApplyEffectRandomModel", ApplyEffectRandomModelInteraction.class, ApplyEffectRandomModelInteraction.CODEC);
     }
 }

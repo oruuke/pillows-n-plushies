@@ -3,5 +3,11 @@
   "Animation": "Characters/Animations/Emote/Pillow_Sit.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Sit.png",
   "IsLooping": true,
-  "HideItemInHand": false
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
 }

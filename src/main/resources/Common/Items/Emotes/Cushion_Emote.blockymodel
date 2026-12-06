@@ -41,11 +41,11 @@
             {
               "id": "3",
               "name": "Cushion",
-              "position": {"x": 0, "y": 0, "z": 0},
+              "position": {"x": 0, "y": 5, "z": 0},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
               "shape": {
                 "type": "box",
-                "offset": {"x": 0, "y": 7, "z": 0},
+                "offset": {"x": 0, "y": -3, "z": 0},
                 "stretch": {"x": 2, "y": 2, "z": 2},
                 "settings": {
                   "isPiece": false,
@@ -91,7 +91,7 @@
               "children": [
                 {
                   "id": "4",
-                  "name": "cube--C1",
+                  "name": "Cushion--C1",
                   "position": {"x": -16, "y": 9, "z": 16},
                   "orientation": {"x": -0.06163, "y": -0.70711, "z": 0, "w": 0.70442},
                   "shape": {
@@ -143,7 +143,7 @@
                 },
                 {
                   "id": "5",
-                  "name": "cube--C2",
+                  "name": "Cushion--C2",
                   "position": {"x": -16, "y": 9, "z": -16},
                   "orientation": {"x": 0.04358, "y": 0.9981, "z": 0.04358, "w": -0.0019},
                   "shape": {
@@ -195,7 +195,7 @@
                 },
                 {
                   "id": "6",
-                  "name": "cube--C3",
+                  "name": "Cushion--C3",
                   "position": {"x": 16, "y": 9, "z": -16},
                   "orientation": {"x": 0, "y": 0.70643, "z": 0.06166, "w": 0.70509},
                   "shape": {
@@ -247,7 +247,7 @@
                 },
                 {
                   "id": "7",
-                  "name": "cube--C4",
+                  "name": "Cushion--C4",
                   "position": {"x": 0, "y": 8, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                   "shape": {
@@ -299,7 +299,7 @@
                 },
                 {
                   "id": "8",
-                  "name": "cube--C5",
+                  "name": "Cushion--C5",
                   "position": {"x": 16, "y": 9, "z": 16},
                   "orientation": {"x": -0.04358, "y": 0.0019, "z": 0.04358, "w": 0.9981},
                   "shape": {
@@ -351,7 +351,7 @@
                 },
                 {
                   "id": "9",
-                  "name": "cube--C6",
+                  "name": "Cushion--C6",
                   "position": {"x": 0, "y": 17, "z": 0},
                   "orientation": {"x": 0.65328, "y": -0.2706, "z": 0.2706, "w": 0.65328},
                   "shape": {

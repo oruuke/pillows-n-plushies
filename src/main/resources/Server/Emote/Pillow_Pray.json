@@ -3,12 +3,12 @@
   "Name": "Pray",
   "Animation": "Characters/Animations/Emote/Pillow_Pray.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Pray.png",
-  "IsLooping": false,
+  "IsLooping": true,
   "HideItemInHand": true,
   "ItemAttachments": [
     {
       "ItemId": "Cushion_Emote",
-      "AttachmentPoint": "None"
+      "AttachmentPoint": "Back-Attachment"
     }
   ]
 }

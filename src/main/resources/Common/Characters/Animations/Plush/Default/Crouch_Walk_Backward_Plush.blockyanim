@@ -1,68 +1,50 @@
 {
   "formatVersion": 1,
-  "duration": 30,
+  "duration": 48,
   "holdLastKeyframe": false,
   "nodeAnimations": {
-    "L-Arm": {
-      "position": [
-        {
-          "time": 0,
-          "delta": {"x": 0, "y": -1, "z": 0},
-          "interpolationType": "linear"
-        }
-      ],
-      "orientation": [
-        {
-          "time": 0,
-          "delta": {"x": 0, "y": 0, "z": -0.38268, "w": 0.92388},
-          "interpolationType": "linear"
-        }
-      ],
-      "shapeStretch": [],
-      "shapeVisible": [],
-      "shapeUvOffset": []
-    },
     "Plushie-Pelvis": {
       "position": [
         {
           "time": 0,
           "delta": {"x": 2, "y": 0, "z": -5},
-          "interpolationType": "smooth"
+          "interpolationType": "linear"
         },
         {
-          "time": 12,
+          "time": 9,
+          "delta": {"x": 1.94, "y": 0, "z": -5},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 27,
           "delta": {"x": -2, "y": 0, "z": -5},
-          "interpolationType": "smooth"
+          "interpolationType": "linear"
+        },
+        {
+          "time": 36,
+          "delta": {"x": -1.94, "y": 0, "z": -5},
+          "interpolationType": "linear"
         }
       ],
       "orientation": [
         {
           "time": 0,
           "delta": {"x": 0, "y": 0, "z": -0.04362, "w": 0.99905},
-          "interpolationType": "smooth"
+          "interpolationType": "linear"
         },
         {
-          "time": 12,
-          "delta": {"x": 0, "y": 0, "z": 0.04362, "w": 0.99905},
-          "interpolationType": "smooth"
-        }
-      ],
-      "shapeStretch": [],
-      "shapeVisible": [],
-      "shapeUvOffset": []
-    },
-    "strap": {
-      "position": [
-        {
-          "time": 0,
-          "delta": {"x": 0, "y": -4, "z": 0},
+          "time": 9,
+          "delta": {"x": -0.00377, "y": -0.08708, "z": -0.04311, "w": 0.99526},
           "interpolationType": "linear"
-        }
-      ],
-      "orientation": [
+        },
         {
-          "time": 0,
-          "delta": {"x": 0.08624, "y": -0.00981, "z": 0.19222, "w": 0.97751},
+          "time": 27,
+          "delta": {"x": 0, "y": 0, "z": 0.04362, "w": 0.99905},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 36,
+          "delta": {"x": -0.00362, "y": 0.08708, "z": 0.04146, "w": 0.99533},
           "interpolationType": "linear"
         }
       ],
@@ -95,6 +77,25 @@
       "shapeVisible": [],
       "shapeUvOffset": []
     },
+    "strap": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": 0, "y": -4, "z": 0},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [
+        {
+          "time": 0,
+          "delta": {"x": 0.08624, "y": -0.00981, "z": 0.19222, "w": 0.97751},
+          "interpolationType": "linear"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    },
     "R-Arm": {
       "position": [
         {
@@ -114,18 +115,37 @@
       "shapeVisible": [],
       "shapeUvOffset": []
     },
-    "L-Strap": {
+    "L-Arm": {
       "position": [
         {
           "time": 0,
-          "delta": {"x": -0.7, "y": -2, "z": 0},
+          "delta": {"x": 0, "y": -1, "z": 0},
           "interpolationType": "linear"
         }
       ],
       "orientation": [
         {
           "time": 0,
-          "delta": {"x": 0, "y": 0, "z": -0.13053, "w": 0.99144},
+          "delta": {"x": 0, "y": 0, "z": -0.38268, "w": 0.92388},
+          "interpolationType": "linear"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    },
+    "L-Strap": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": -0.5, "y": -1, "z": 0},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [
+        {
+          "time": 0,
+          "delta": {"x": 0, "y": 0, "z": 0, "w": 1},
           "interpolationType": "linear"
         }
       ],

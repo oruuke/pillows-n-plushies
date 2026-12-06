@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "duration": 54,
+  "holdLastKeyframe": false,
+  "nodeAnimations": {
+    "Plushie-Pelvis": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": 1, "y": 0.5, "z": 0},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 9,
+          "delta": {"x": -3, "y": 4, "z": 0},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 18,
+          "delta": {"x": -2.67, "y": 2.83, "z": 0},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 27,
+          "delta": {"x": -0.42, "y": 0.88, "z": 0},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 36,
+          "delta": {"x": 1.82, "y": 3.93, "z": 0},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 45,
+          "delta": {"x": 1.25, "y": 2.63, "z": 0},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [
+        {
+          "time": 0,
+          "delta": {"x": 0.0038, "y": -0.08707, "z": -0.04345, "w": 0.99525},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 9,
+          "delta": {"x": 0.122, "y": 0.07475, "z": -0.09741, "w": 0.98491},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 18,
+          "delta": {"x": 0.03239, "y": 0.16028, "z": 0.00617, "w": 0.98652},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 27,
+          "delta": {"x": -0.00367, "y": 0.08009, "z": 0.11523, "w": 0.9901},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 36,
+          "delta": {"x": 0.1282, "y": -0.08799, "z": 0.08433, "w": 0.98423},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 45,
+          "delta": {"x": 0.0293, "y": -0.13487, "z": -0.04826, "w": 0.98925},
+          "interpolationType": "linear"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    }
+  }
+}

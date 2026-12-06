@@ -40,9 +40,9 @@
       ]
     },
     "PositionOffset": {
-      "X": 0.80,
+      "X": 0.0,
       "Z": 1.40,
-      "Y": 0.20
+      "Y": 0.40
     }
   },
   "PhysicsValues": {
@@ -151,7 +151,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
-          "Speed": 2.0,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -172,7 +172,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
-          "Speed": 0.80,
+          "Speed": 0.50,
           "Looping": false
         }
       ]
@@ -203,7 +203,7 @@
     "Sprint": {
       "Animations": [
         {
-          "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
+          "Animation": "Characters/Animations/Plush/Default/Run_Plush.blockyanim",
           "Speed": 2.0,
           "Looping": true
         }
@@ -214,7 +214,7 @@
         {
           "Animation": "Characters/Animations/Plush/Default/Crouch_Plush.blockyanim",
           "BlendingDuration": 0.1,
-          "Speed": 0.5,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -227,7 +227,7 @@
         {
           "Animation": "Characters/Animations/Plush/Default/Crouch_Walk_Plush.blockyanim",
           "BlendingDuration": 0.1,
-          "Speed": 0.8,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -240,7 +240,7 @@
         {
           "Animation": "Characters/Animations/Plush/Default/Crouch_Walk_Backward_Plush.blockyanim",
           "BlendingDuration": 0.1,
-          "Speed": 0.8,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75

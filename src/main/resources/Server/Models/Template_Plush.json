@@ -62,9 +62,9 @@
       ]
     },
     "PositionOffset": {
-      "X": 0.80,
+      "X": 0.0,
       "Z": 1.40,
-      "Y": 0.20
+      "Y": 0.40
     }
   },
   "PhysicsValues": {
@@ -173,7 +173,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
-          "Speed": 1.5,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -184,7 +184,7 @@
     "WalkBackward": {
       "Animations": [
         {
-          "Animation": "Characters/Animations/Default/Walk_Backward.blockyanim",
+          "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
           "Speed": 1.0,
           "FootstepIntervals": [
             25,
@@ -208,7 +208,7 @@
     "RunBackward": {
       "Animations": [
         {
-          "Animation": "Characters/Animations/Default/Run_Backward.blockyanim",
+          "Animation": "Characters/Animations/Plush/Flavor/Walk_Plush.blockyanim",
           "Speed": 0.9,
           "FootstepIntervals": [
             25,
@@ -247,7 +247,7 @@
         {
           "Animation": "Characters/Animations/Default/Crouch_Walk.blockyanim",
           "BlendingDuration": 0.1,
-          "Speed": 0.8,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -260,7 +260,7 @@
         {
           "Animation": "Characters/Animations/Default/Crouch_Walk_Backward.blockyanim",
           "BlendingDuration": 0.1,
-          "Speed": 0.8,
+          "Speed": 1.0,
           "FootstepIntervals": [
             25,
             75
@@ -295,7 +295,7 @@
           "Animation": "Characters/Animations/Default/Jump.blockyanim",
           "BlendingDuration": 0.1,
           "Looping": false,
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Jump"
         }
       ]
@@ -304,7 +304,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Default/Jump_Crouch.blockyanim",
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Jump"
         }
       ]
@@ -440,7 +440,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Glide/Glide_Idle.blockyanim",
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Glide_Stationary"
         }
       ]
@@ -449,7 +449,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Glide/Glide.blockyanim",
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Glide_Motion"
         }
       ]
@@ -458,7 +458,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Glide/Glide_Backward.blockyanim",
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Glide_Motion"
         }
       ]
@@ -467,7 +467,7 @@
       "Animations": [
         {
           "Animation": "Characters/Animations/Glide/Glide_Fast.blockyanim",
-          "Speed": 1,
+          "Speed": 1.0,
           "SoundEventId": "SFX_Player_Glide_Motion"
         }
       ]

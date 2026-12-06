@@ -1,0 +1,12 @@
+{
+  "$Requires": "com.gaiagauntlet.gauntlet:Gauntlet",
+  "Texture": "Items/Blocks/Cushions/Cushion_Yellow.png",
+  "BlockType": {
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Blocks/Cushions/Cushion_Yellow.png",
+        "Weight": 1
+      }
+    ]
+  }
+}

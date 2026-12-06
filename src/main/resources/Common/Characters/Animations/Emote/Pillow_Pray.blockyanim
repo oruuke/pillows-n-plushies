@@ -7,17 +7,17 @@
       "position": [
         {
           "time": 0,
-          "delta": {"x": 0, "y": 0, "z": -46},
+          "delta": {"x": 0, "y": 6, "z": -46},
           "interpolationType": "linear"
         },
         {
           "time": 30,
-          "delta": {"x": 0, "y": -0.33, "z": -46},
+          "delta": {"x": 0, "y": 5.67, "z": -46},
           "interpolationType": "linear"
         },
         {
           "time": 48,
-          "delta": {"x": 0, "y": -5.73, "z": -32.82},
+          "delta": {"x": 0, "y": -0.73, "z": -32.82},
           "interpolationType": "linear"
         },
         {
@@ -527,7 +527,7 @@
       "position": [
         {
           "time": 0,
-          "delta": {"x": 0, "y": -5, "z": 0},
+          "delta": {"x": 0, "y": -6, "z": 0},
           "interpolationType": "linear"
         }
       ],

@@ -6,7 +6,7 @@
   "HideItemInHand": true,
   "ItemAttachments": [
     {
-      "ItemId": "Gaia_Plush_Emote",
+      "ItemId": "Cushion_Double_Emote",
       "AttachmentPoint": "Back-Attachment"
     }
   ]

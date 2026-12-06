@@ -523,19 +523,6 @@
       "shapeVisible": [],
       "shapeUvOffset": []
     },
-    "Cushion": {
-      "position": [
-        {
-          "time": 0,
-          "delta": {"x": 0, "y": -45, "z": 0},
-          "interpolationType": "linear"
-        }
-      ],
-      "orientation": [],
-      "shapeStretch": [],
-      "shapeVisible": [],
-      "shapeUvOffset": []
-    },
     "Origin": {
       "position": [
         {

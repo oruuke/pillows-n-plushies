@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "1",
-      "name": "Back-Attachment",
+      "name": "Mount-Attachment",
       "position": {"x": 0, "y": 0, "z": 0},
       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
       "shape": {
@@ -1982,8 +1982,8 @@
                                   },
                                   "bottom": {
                                     "offset": {"x": 92, "y": 54},
-                                    "mirror": {"x": false, "y": false},
-                                    "angle": 90
+                                    "mirror": {"x": true, "y": true},
+                                    "angle": 270
                                   }
                                 },
                                 "unwrapMode": "custom",

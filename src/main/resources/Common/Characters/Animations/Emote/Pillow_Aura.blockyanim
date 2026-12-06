@@ -525,6 +525,30 @@
       "shapeStretch": [],
       "shapeVisible": [],
       "shapeUvOffset": []
+    },
+    "Back-Attachment": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": -22.87599, "y": -100.70974, "z": 65.77662},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 22,
+          "delta": {"x": -22.88, "y": -105.24017, "z": 57.74094},
+          "interpolationType": "smooth"
+        }
+      ],
+      "orientation": [
+        {
+          "time": 0,
+          "delta": {"x": 0.37993, "y": -0.69035, "z": -0.15305, "w": 0.59637},
+          "interpolationType": "linear"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
     }
   }
 }

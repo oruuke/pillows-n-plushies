@@ -1,7 +1,14 @@
 {
-  "Name": "Weapon Helicopter",
+  "Id": "Pillowcopter",
+  "Name": "Pillowcopter",
   "Animation": "Characters/Animations/Emote/Pillowcopter.blockyanim",
   "Icon": "Icons/Emotes/Pillowcopter.png",
   "IsLooping": false,
-  "HideItemInHand": false
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Body_Pillow",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
 }

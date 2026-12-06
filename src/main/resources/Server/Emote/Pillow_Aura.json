@@ -1,7 +1,14 @@
 {
+  "Id": "Pillow_Aura",
   "Name": "Aura",
   "Animation": "Characters/Animations/Emote/Pillow_Aura.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Aura.png",
   "IsLooping": true,
-  "HideItemInHand": true
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "Back-Attachment"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "ItemAttachments": [
     {
       "ItemId": "Cushion_Emote",
-      "AttachmentPoint": "Attachment"
+      "AttachmentPoint": "Back-Attachment"
     }
   ]
 }

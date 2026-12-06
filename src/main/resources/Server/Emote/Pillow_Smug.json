@@ -3,5 +3,11 @@
   "Animation": "Characters/Animations/Emote/Pillow_Smug.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Smug.png",
   "IsLooping": true,
-  "HideItemInHand": true
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "Back-Attachment"
+    }
+  ]
 }

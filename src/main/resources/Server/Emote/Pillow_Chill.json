@@ -1,0 +1,13 @@
+{
+  "Name": "Chill",
+  "Animation": "Characters/Animations/Emote/Pillow_Chill.blockyanim",
+  "Icon": "Icons/Emotes/Pillow_Chill.png",
+  "IsLooping": true,
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "Back-Attachment"
+    }
+  ]
+}

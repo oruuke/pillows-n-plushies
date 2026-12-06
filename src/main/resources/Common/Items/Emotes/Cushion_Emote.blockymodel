@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "1",
-      "name": "Mount-Attachment",
+      "name": "Back-Attachment",
       "position": {"x": 0, "y": 0, "z": 0},
       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
       "shape": {
@@ -41,7 +41,7 @@
             {
               "id": "3",
               "name": "Cushion",
-              "position": {"x": 0, "y": 0, "z": 0},
+              "position": {"x": 0, "y": -5, "z": 0},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
               "shape": {
                 "type": "box",

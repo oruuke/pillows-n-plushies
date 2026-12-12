@@ -26,7 +26,7 @@
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "quad",
-            "offset": {"x": 0, "y": 0, "z": 0},
+            "offset": {"x": 0, "y": 0, "z": 0.2},
             "stretch": {"x": 0.95, "y": 0.95, "z": 0.95},
             "settings": {
               "isPiece": false,
@@ -49,36 +49,58 @@
             {
               "id": "3",
               "name": "R-Eye",
-              "position": {"x": 0, "y": -0.5, "z": 0.1},
+              "position": {"x": 0, "y": -0.5, "z": -0.1},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
               "shape": {
-                "type": "quad",
+                "type": "none",
                 "offset": {"x": -0.25, "y": -0.25, "z": 0.1},
-                "stretch": {"x": 1, "y": 1, "z": 1.2},
+                "stretch": {"x": 1, "y": 1, "z": 1},
                 "settings": {
-                  "isPiece": false,
-                  "size": {"x": 14, "y": 14},
-                  "normal": "+Z"
+                  "isPiece": false
                 },
-                "textureLayout": {
-                  "front": {
-                    "offset": {"x": 1, "y": 17},
-                    "mirror": {"x": false, "y": false},
-                    "angle": 0
-                  }
-                },
+                "textureLayout": {},
                 "unwrapMode": "custom",
                 "visible": true,
                 "doubleSided": false,
                 "shadingMode": "flat"
-              }
+              },
+              "children": [
+                {
+                  "id": "4",
+                  "name": "R-Eye--C1",
+                  "position": {"x": -0.25, "y": -0.25, "z": 0.1},
+                  "orientation": {"x": 0, "y": 0, "z": 0.25882, "w": 0.96593},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 0, "z": 0.1},
+                    "stretch": {"x": 0.8, "y": 0.8, "z": 1.2},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 14, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 1, "y": 17},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
             }
           ]
         }
       ]
     },
     {
-      "id": "4",
+      "id": "5",
       "name": "L-Eye-Attachment",
       "position": {"x": 7, "y": 104.5, "z": 14.5},
       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -97,13 +119,13 @@
       },
       "children": [
         {
-          "id": "5",
+          "id": "6",
           "name": "L-Eye-Background",
           "position": {"x": 0, "y": 0.5, "z": 0},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "quad",
-            "offset": {"x": 0, "y": 0, "z": 0},
+            "offset": {"x": 0, "y": 0, "z": 0.2},
             "stretch": {"x": -0.95, "y": 0.95, "z": 0.95},
             "settings": {
               "isPiece": false,
@@ -118,37 +140,59 @@
               }
             },
             "unwrapMode": "custom",
-            "visible": false,
+            "visible": true,
             "doubleSided": false,
             "shadingMode": "flat"
           },
           "children": [
             {
-              "id": "6",
+              "id": "7",
               "name": "L-Eye",
-              "position": {"x": 0, "y": -0.5, "z": 0.1},
+              "position": {"x": 0, "y": -0.5, "z": -0.1},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
               "shape": {
-                "type": "quad",
+                "type": "none",
                 "offset": {"x": 0.25, "y": -0.25, "z": 0.1},
-                "stretch": {"x": 1, "y": 1, "z": 1.2},
+                "stretch": {"x": 1, "y": 1, "z": 1},
                 "settings": {
-                  "isPiece": false,
-                  "size": {"x": 14, "y": 14},
-                  "normal": "+Z"
+                  "isPiece": false
                 },
-                "textureLayout": {
-                  "front": {
-                    "offset": {"x": 17, "y": 17},
-                    "mirror": {"x": false, "y": false},
-                    "angle": 0
-                  }
-                },
+                "textureLayout": {},
                 "unwrapMode": "custom",
-                "visible": false,
+                "visible": true,
                 "doubleSided": false,
                 "shadingMode": "flat"
-              }
+              },
+              "children": [
+                {
+                  "id": "8",
+                  "name": "L-Eye--C1",
+                  "position": {"x": 0.25, "y": -0.25, "z": 0.1},
+                  "orientation": {"x": 0, "y": 0, "z": -0.17365, "w": 0.98481},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 0, "z": 0.1},
+                    "stretch": {"x": 0.8, "y": 0.8, "z": 1.2},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 14, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 17, "y": 17},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
             }
           ]
         }

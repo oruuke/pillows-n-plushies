@@ -92,12 +92,12 @@
         },
         {
           "time": 105,
-          "delta": {"x": -0.03752, "y": 0, "z": 0, "w": 0.9993},
+          "delta": {"x": -0.08107, "y": 0, "z": 0, "w": 0.99671},
           "interpolationType": "smooth"
         },
         {
           "time": 240,
-          "delta": {"x": -0.13831, "y": 0, "z": 0, "w": 0.99039},
+          "delta": {"x": -0.18138, "y": 0, "z": 0, "w": 0.98341},
           "interpolationType": "smooth"
         }
       ],
@@ -326,7 +326,7 @@
         },
         {
           "time": 240,
-          "delta": {"x": 0.17176, "y": 0.05091, "z": -0.37617, "w": 0.90906},
+          "delta": {"x": 0.17176, "y": 0.05091, "z": -0.37617, "w": 0.90907},
           "interpolationType": "smooth"
         }
       ],
@@ -966,6 +966,78 @@
           "interpolationType": "linear"
         }
       ]
+    },
+    "R-Eye-Background": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": 0, "y": 0, "z": -2},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    },
+    "L-Eye-Background": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": 0, "y": 0, "z": -2},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    },
+    "CapeBack": {
+      "position": [],
+      "orientation": [
+        {
+          "time": 60,
+          "delta": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 90,
+          "delta": {"x": 0.21644, "y": 0, "z": 0, "w": 0.9763},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 105,
+          "delta": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "interpolationType": "smooth"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
+    },
+    "Back_Cloth_1": {
+      "position": [],
+      "orientation": [
+        {
+          "time": 60,
+          "delta": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 90,
+          "delta": {"x": 0.17365, "y": 0, "z": 0, "w": 0.98481},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 105,
+          "delta": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "interpolationType": "smooth"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
     }
   }
 }

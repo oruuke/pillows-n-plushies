@@ -1,0 +1,57 @@
+{
+  "TranslationProperties": {
+    "Name": "pillow eyes right"
+  },
+  "Quality": "Technical",
+  "PlayerAnimationsId": "Item",
+  "SubCategory": "pillow",
+  "IconProperties": {
+    "Scale": 0.32,
+    "Rotation": [
+      22.5,
+      47,
+      22.5
+    ],
+    "Translation": [
+      -22,
+      -20
+    ]
+  },
+  "Texture": "Items/Body_Attachments/Eyes/Eyes_Textures/Eyes_Crazy_Yellow.png",
+  "BlockType": {
+    "CustomModel": "Items/Body_Attachments/Eyes/Pillow_Eyes_R.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Body_Attachments/Eyes/Eyes_Textures/Eyes_Crazy_Yellow.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Supporting": {
+      "Up": [
+        {}
+      ]
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "SoftBlocks"
+      }
+    },
+    "ParticleColor": "#f4f0ff",
+    "Flags": {},
+    "Group": "Cloth",
+    "BlockSoundSetId": "Cloth",
+    "PhysicalMaterialId": "Cloth",
+    "BlockParticleSetId": "Dust"
+  },
+  "ItemSoundSetId": "ISS_Items_Cloth"
+}

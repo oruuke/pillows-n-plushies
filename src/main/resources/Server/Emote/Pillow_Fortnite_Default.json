@@ -1,0 +1,8 @@
+{
+  "Id": "Pillow_Poison",
+  "Name": "Poison",
+  "Animation": "Characters/Animations/Emote/Pillow_Fortnite_Default.blockyanim",
+  "Icon": "Icons/Emotes/Pillow_Aura.png",
+  "IsLooping": false,
+  "HideItemInHand": true
+}

@@ -1,0 +1,22 @@
+{
+  "Id": "Pillow_Aura",
+  "Name": "Aura",
+  "Animation": "Characters/Animations/Emote/Pillow_Ara_Ara.blockyanim",
+  "Icon": "Icons/Emotes/Pillow_Aura.png",
+  "IsLooping": true,
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Pillow_Potion_Glow",
+      "AttachmentPoint": "R-Attachment"
+    },
+    {
+      "ItemId": "Pillow_Eyes_R",
+      "AttachmentPoint": "R-Eye-Attachment"
+    },
+    {
+      "ItemId": "Pillow_Eyes_L",
+      "AttachmentPoint": "L-Eye-Attachment"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
     "Group": "com.oruuke",
     "Name": "pillows-n-plushies",
-    "Version": "7.6.1",
+    "Version": "7.7.0",
     "Description": "weaponised femboy body pillows (dakimakura), cushion blocks, plushies, fumo, futon bed, lain onesie mage robes, pillow hexstaff, pillow hexbook, and hexcode glyph guide for hex magic via patchly! astolfo, ferris, rimuru, and lain!",
     "Authors": [
         {
@@ -9,7 +9,7 @@
         }
     ],
     "Website": "https://github.com/oruuke/pillows-n-plushies",
-    "ServerVersion": ">=0.8.0-pre.8",
+    "ServerVersion": ">=0.8.1",
     "Dependencies": {
         "Hytale:AssetModule": "*",
         "Hytale:EntityModule": "*",

@@ -1,1 +1,1 @@
-- new emotes and emote attachments!
+- fixed attachment items to be hidden better

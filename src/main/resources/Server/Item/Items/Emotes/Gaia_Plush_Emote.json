@@ -4,7 +4,7 @@
     "Name": "pillow.items.Gaia_Plush.name",
     "Description": "pillow.items.Gaia_Plush.description"
   },
-  "Quality": "Technical",
+  "Quality": "Developer",
   "PlayerAnimationsId": "Item",
   "MaxStack": 100,
   "Set": "Furniture_Misc",
@@ -57,29 +57,6 @@
     "BlockSoundSetId": "Plushie",
     "PhysicalMaterialId": "Cloth",
     "BlockParticleSetId": "Dust"
-  },
-  "Recipe": {
-    "Input": [
-      {
-        "ItemId": "Cloth_Block_Wool_Green",
-        "Quantity": 2
-      },
-      {
-        "ItemId": "Ingredient_Fibre",
-        "Quantity": 4
-      }
-    ],
-    "BenchRequirement": [
-      {
-        "Type": "Crafting",
-        "Id": "Pillow_Bench",
-        "Categories": [
-          "Pillow_Plushies"
-        ],
-        "RequiredTierLevel": 2
-      }
-    ],
-    "TimeSeconds": 16
   },
   "IconProperties": {
     "Scale": 0.7,

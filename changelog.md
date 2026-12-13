@@ -1,1 +1,1 @@
-- fixed simon model and cushion recipe
+- new emotes and emote attachments!

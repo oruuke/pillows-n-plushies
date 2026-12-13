@@ -6,7 +6,7 @@
   "Categories": [
     "Furniture.Lighting"
   ],
-  "Quality": "Technical",
+  "Quality": "Developer",
   "Set": "Furniture_Crude",
   "Icon": "Icons/ItemsGenerated/Furniture_Royal_Magic_Potion_Glow.png",
   "IconProperties": {
@@ -32,19 +32,6 @@
   "Interactions": {
     "Primary": "Root_Unarmed_Attack_Swing_Left",
     "Secondary": "Block_Secondary"
-  },
-  "Recipe": {
-    "Input": [
-      {
-        "ResourceTypeId": "Wood_Trunk",
-        "Quantity": 1
-      },
-      {
-        "ItemId": "Ingredient_Tree_Sap",
-        "Quantity": 1
-      }
-    ],
-    "OutputQuantity": 1
   },
   "BlockType": {
     "PlacementSettings": {

@@ -7,7 +7,7 @@
     "Blocks.Deco",
     "Furniture.Furniture"
   ],
-  "Quality": "Technical",
+  "Quality": "Developer",
   "PlayerAnimationsId": "Item",
   "MaxStack": 100,
   "Set": "Furniture_Misc",

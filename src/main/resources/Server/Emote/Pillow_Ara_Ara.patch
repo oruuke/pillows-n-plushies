@@ -1,9 +1,9 @@
 {
   "$Requires": "com.gaiagauntlet.gauntlet:Gauntlet",
-  "Id": "Pillow_Applause",
+  "Id": "GG_Applause",
   "Name": "Applause",
   "Animation": "Characters/Animations/Emote/GG_Applause.blockyanim",
-  "Icon": "Icons/Emotes/Pillow_Aura.png",
+  "Icon": "Icons/Emotes/GG_Applause.png",
   "IsLooping": true,
   "HideItemInHand": true,
   "ItemAttachments": []

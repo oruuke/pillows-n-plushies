@@ -4,7 +4,7 @@
     "Name": "evo pillow",
     "Description": "pillow.items.Blank_Body_Pillow.description"
   },
-  "Quality": "Developer",
+  "Quality": "Common",
   "Icon": "Icons/ItemsGenerated/Blank_Body_Pillow.png",
   "Texture": "Items/Blocks/Pillows/Evo_Body_Pillow.png",
   "Model": "Items/Blocks/Pillows/Body_Pillow_New.blockymodel",

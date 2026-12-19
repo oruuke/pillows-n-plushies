@@ -2,15 +2,15 @@
   "nodes": [
     {
       "id": "1",
-      "name": "Main",
+      "name": "R-Attachment",
       "position": {"x": 4, "y": 2, "z": 0},
-      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+      "orientation": {"x": -0.31888, "y": 0.21134, "z": 0.63204, "w": 0.67392},
       "shape": {
         "type": "none",
         "offset": {"x": 0, "y": 0, "z": 0},
         "stretch": {"x": 1, "y": 1, "z": 1},
         "settings": {
-          "isPiece": false
+          "isPiece": true
         },
         "textureLayout": {},
         "unwrapMode": "custom",
@@ -21,7 +21,7 @@
       "children": [
         {
           "id": "2",
-          "name": "bone",
+          "name": "Pillow-Origin",
           "position": {"x": 0, "y": 7, "z": 0},
           "orientation": {"x": 0.54168, "y": 0.06162, "z": -0.45452, "w": 0.70441},
           "shape": {
@@ -35,23 +35,23 @@
             "textureLayout": {
               "back": {
                 "offset": {"x": 10, "y": 0},
-                "mirror": {"x": false, "y": false},
-                "angle": 90
+                "mirror": {"x": true, "y": true},
+                "angle": 270
               },
               "right": {
                 "offset": {"x": 0, "y": 100},
-                "mirror": {"x": false, "y": false},
-                "angle": 270
-              },
-              "front": {
-                "offset": {"x": 0, "y": 28},
                 "mirror": {"x": true, "y": true},
                 "angle": 90
               },
+              "front": {
+                "offset": {"x": 0, "y": 28},
+                "mirror": {"x": false, "y": false},
+                "angle": 270
+              },
               "left": {
                 "offset": {"x": 10, "y": 0},
-                "mirror": {"x": false, "y": false},
-                "angle": 90
+                "mirror": {"x": true, "y": true},
+                "angle": 270
               },
               "top": {
                 "offset": {"x": 29, "y": 0},
@@ -143,23 +143,23 @@
                 "textureLayout": {
                   "back": {
                     "offset": {"x": 10, "y": 0},
-                    "mirror": {"x": false, "y": false},
-                    "angle": 90
+                    "mirror": {"x": true, "y": true},
+                    "angle": 270
                   },
                   "right": {
                     "offset": {"x": 0, "y": 100},
-                    "mirror": {"x": false, "y": false},
-                    "angle": 270
-                  },
-                  "front": {
-                    "offset": {"x": 0, "y": 28},
                     "mirror": {"x": true, "y": true},
                     "angle": 90
                   },
+                  "front": {
+                    "offset": {"x": 0, "y": 28},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 270
+                  },
                   "left": {
                     "offset": {"x": 10, "y": 0},
-                    "mirror": {"x": false, "y": false},
-                    "angle": 90
+                    "mirror": {"x": true, "y": true},
+                    "angle": 270
                   },
                   "top": {
                     "offset": {"x": 29, "y": 0},
@@ -299,8 +299,8 @@
                       },
                       "right": {
                         "offset": {"x": 0, "y": 100},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 270
+                        "mirror": {"x": true, "y": true},
+                        "angle": 90
                       },
                       "front": {
                         "offset": {"x": 0, "y": 100},
@@ -351,8 +351,8 @@
                       },
                       "right": {
                         "offset": {"x": 0, "y": 100},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 270
+                        "mirror": {"x": true, "y": true},
+                        "angle": 90
                       },
                       "front": {
                         "offset": {"x": 0, "y": 95},
@@ -361,8 +361,8 @@
                       },
                       "left": {
                         "offset": {"x": 5, "y": 50},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 90
+                        "mirror": {"x": true, "y": true},
+                        "angle": 270
                       },
                       "top": {
                         "offset": {"x": 0, "y": 50},
@@ -424,8 +424,8 @@
                       },
                       "right": {
                         "offset": {"x": 0, "y": 100},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 90
+                        "mirror": {"x": false, "y": false},
+                        "angle": 270
                       },
                       "front": {
                         "offset": {"x": 3, "y": 100},
@@ -434,8 +434,8 @@
                       },
                       "left": {
                         "offset": {"x": 5, "y": 50},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 270
+                        "mirror": {"x": false, "y": false},
+                        "angle": 90
                       },
                       "top": {
                         "offset": {"x": 8, "y": 50},
@@ -486,8 +486,8 @@
                       },
                       "left": {
                         "offset": {"x": 5, "y": 50},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 270
+                        "mirror": {"x": false, "y": false},
+                        "angle": 90
                       },
                       "top": {
                         "offset": {"x": 0, "y": 50},
@@ -513,6 +513,6 @@
       ]
     }
   ],
-  "format": "character",
+  "format": "prop",
   "lod": "auto"
 }

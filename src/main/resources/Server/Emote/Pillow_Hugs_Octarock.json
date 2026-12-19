@@ -1,0 +1,14 @@
+{
+  "Id": "Pillow_Hugs_Octarock",
+  "Name": "Hugs (Octarock)",
+  "Animation": "Characters/Animations/Emote/Pillow_Hugs_Pillow.blockyanim",
+  "Icon": "Icons/Emotes/Pillowcopter.png",
+  "IsLooping": true,
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Octarock_Body_Pillow",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
+}

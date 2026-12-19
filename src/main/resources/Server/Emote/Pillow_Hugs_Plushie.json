@@ -1,0 +1,14 @@
+{
+  "Id": "Pillow_Hugs_Plushie",
+  "Name": "Hugs (Plushie)",
+  "Animation": "Characters/Animations/Emote/Pillow_Hugs_Plushie.blockyanim",
+  "Icon": "Icons/Emotes/Pillowcopter.png",
+  "IsLooping": true,
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
+}

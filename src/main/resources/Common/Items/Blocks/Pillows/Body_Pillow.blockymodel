@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "1",
-      "name": "Main",
+      "name": "R-Attachment",
       "position": {"x": 4, "y": 2, "z": 0},
       "orientation": {"x": -0.31888, "y": 0.21134, "z": 0.63204, "w": 0.67392},
       "shape": {
@@ -10,7 +10,7 @@
         "offset": {"x": 0, "y": 0, "z": 0},
         "stretch": {"x": 1, "y": 1, "z": 1},
         "settings": {
-          "isPiece": false
+          "isPiece": true
         },
         "textureLayout": {},
         "unwrapMode": "custom",
@@ -21,7 +21,7 @@
       "children": [
         {
           "id": "2",
-          "name": "bone",
+          "name": "Pillow-Origin",
           "position": {"x": 0, "y": 7, "z": 0},
           "orientation": {"x": 0.54168, "y": 0.06162, "z": -0.45452, "w": 0.70441},
           "shape": {
@@ -40,8 +40,8 @@
               },
               "right": {
                 "offset": {"x": 57, "y": 60},
-                "mirror": {"x": true, "y": true},
-                "angle": 90
+                "mirror": {"x": false, "y": false},
+                "angle": 270
               },
               "front": {
                 "offset": {"x": 9, "y": 60},
@@ -50,8 +50,8 @@
               },
               "left": {
                 "offset": {"x": 67, "y": 10},
-                "mirror": {"x": true, "y": true},
-                "angle": 270
+                "mirror": {"x": false, "y": false},
+                "angle": 90
               },
               "top": {
                 "offset": {"x": 9, "y": 10},
@@ -92,8 +92,8 @@
                   },
                   "right": {
                     "offset": {"x": 62, "y": 60},
-                    "mirror": {"x": true, "y": true},
-                    "angle": 90
+                    "mirror": {"x": false, "y": false},
+                    "angle": 270
                   },
                   "front": {
                     "offset": {"x": 50, "y": 65},
@@ -102,8 +102,8 @@
                   },
                   "left": {
                     "offset": {"x": 62, "y": 10},
-                    "mirror": {"x": true, "y": true},
-                    "angle": 270
+                    "mirror": {"x": false, "y": false},
+                    "angle": 90
                   },
                   "top": {
                     "offset": {"x": 57, "y": 10},
@@ -215,8 +215,8 @@
                       },
                       "right": {
                         "offset": {"x": 4, "y": 60},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 90
+                        "mirror": {"x": false, "y": false},
+                        "angle": 270
                       },
                       "front": {
                         "offset": {"x": 65, "y": 20},
@@ -267,8 +267,8 @@
                       },
                       "right": {
                         "offset": {"x": 23, "y": 60},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 90
+                        "mirror": {"x": false, "y": false},
+                        "angle": 270
                       },
                       "front": {
                         "offset": {"x": 65, "y": 15},
@@ -277,8 +277,8 @@
                       },
                       "left": {
                         "offset": {"x": 62, "y": 10},
-                        "mirror": {"x": true, "y": true},
-                        "angle": 270
+                        "mirror": {"x": false, "y": false},
+                        "angle": 90
                       },
                       "top": {
                         "offset": {"x": 20, "y": 10},
@@ -340,8 +340,8 @@
                       },
                       "right": {
                         "offset": {"x": 57, "y": 60},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 270
+                        "mirror": {"x": true, "y": true},
+                        "angle": 90
                       },
                       "front": {
                         "offset": {"x": 68, "y": 20},
@@ -350,8 +350,8 @@
                       },
                       "left": {
                         "offset": {"x": 28, "y": 10},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 90
+                        "mirror": {"x": true, "y": true},
+                        "angle": 270
                       },
                       "top": {
                         "offset": {"x": 65, "y": 10},
@@ -402,8 +402,8 @@
                       },
                       "left": {
                         "offset": {"x": 9, "y": 10},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 90
+                        "mirror": {"x": true, "y": true},
+                        "angle": 270
                       },
                       "top": {
                         "offset": {"x": 9, "y": 10},

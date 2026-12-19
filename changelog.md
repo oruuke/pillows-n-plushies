@@ -1,1 +1,1 @@
-- fixed attachment items to be hidden better
+- fixed emote icons

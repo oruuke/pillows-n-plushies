@@ -1,7 +1,7 @@
 {
   "Id": "Pillow_Default_Dance",
   "Name": "Default Dance",
-  "Animation": "Characters/Animations/Emote/Pillow_Fortnite_Default.blockyanim",
+  "Animation": "Characters/Animations/Emote/Pillow_Default_Dance.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Breakdance.png",
   "IsLooping": false,
   "HideItemInHand": true

@@ -1,11 +1,11 @@
 {
   "Parent": "Template_Daki",
   "TranslationProperties": {
-    "Name": "evo pillow",
+    "Name": "exodus pillow",
     "Description": "pillow.items.Blank_Body_Pillow.description"
   },
   "Quality": "Common",
-  "Icon": "Icons/ItemsGenerated/Blank_Body_Pillow.png",
+  "Icon": "Icons/ItemsGenerated/Exodus_Body_Pillow.png",
   "Texture": "Items/Blocks/Pillows/Exodus_Body_Pillow.png",
   "Model": "Items/Blocks/Pillows/Body_Pillow_New.blockymodel",
   "BlockType": {
@@ -50,7 +50,7 @@
     "BlockParticleSetId": "Dust"
   },
   "IconProperties": {
-    "Scale": 1.4,
+    "Scale": 1.399999976158142,
     "Rotation": [
       178,
       72,

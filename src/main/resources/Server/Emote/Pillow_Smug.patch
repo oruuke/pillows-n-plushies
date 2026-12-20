@@ -1,4 +1,9 @@
 {
   "$Requires": "com.gaiagauntlet.gauntlet:Gauntlet",
-  "ItemAttachments": []
+  "ItemAttachments": [
+    {
+      "ItemId": "Flame_Longsword",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
 }

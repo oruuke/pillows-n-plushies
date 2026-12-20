@@ -2,7 +2,7 @@
   "Id": "Pillow_Hugs_Octarock",
   "Name": "Hugs (Octarock)",
   "Animation": "Characters/Animations/Emote/Pillow_Hugs_Pillow.blockyanim",
-  "Icon": "Icons/Emotes/Pillowcopter.png",
+  "Icon": "Icons/Emotes/Pillow_Hug_Pillow.png",
   "IsLooping": true,
   "HideItemInHand": true,
   "ItemAttachments": [

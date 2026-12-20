@@ -1,13 +1,13 @@
 {
-  "Id": "Pillow_Hugs_Ev0",
-  "Name": "Hugs (Ev0)",
+  "Id": "Pillow_Hugs_Exodus",
+  "Name": "Hugs Exodus",
   "Animation": "Characters/Animations/Emote/Pillow_Hugs_Pillow.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Hug_Pillow.png",
   "IsLooping": true,
   "HideItemInHand": true,
   "ItemAttachments": [
     {
-      "ItemId": "Evo_Body_Pillow",
+      "ItemId": "Exodus_Body_Pillow",
       "AttachmentPoint": "R-Attachment"
     }
   ]

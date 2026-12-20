@@ -1,1 +1,3 @@
+- new pillows
+- new emotes
 - fixed emote icons

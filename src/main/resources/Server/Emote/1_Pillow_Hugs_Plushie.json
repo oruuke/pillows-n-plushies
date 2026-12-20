@@ -1,6 +1,6 @@
 {
   "Id": "Pillow_Hugs_Plushie",
-  "Name": "Hugs (Plushie)",
+  "Name": "Hugs Plushie",
   "Animation": "Characters/Animations/Emote/Pillow_Hugs_Plushie.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Hug_Plushie.png",
   "IsLooping": true,

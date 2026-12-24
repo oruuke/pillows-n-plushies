@@ -3,3 +3,6 @@
 
 - added gindew plushie
 - new emotes and emote attachments!
+- new pillows
+- new emotes
+- fixed emote icons

@@ -2,7 +2,7 @@
   "Id": "Pillow_Gaias_Grace",
   "Name": "Gaia's Grace",
   "Animation": "Characters/Animations/Emote/Pillow_Gaias_Grace.blockyanim",
-  "Icon": "Icons/Emotes/Pillow_Pray.png",
+  "Icon": "Icons/Emotes/Pillow_Gaias_Grace.png",
   "IsLooping": false,
   "HideItemInHand": true,
   "ItemAttachments": [

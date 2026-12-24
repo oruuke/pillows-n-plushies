@@ -1,6 +1,6 @@
 {
   "Name": "Breakdance",
-  "Animation": "Characters/Animations/Emote/Pillow_Sims_Breakdance.blockyanim",
+  "Animation": "Characters/Animations/Emote/Pillow_Breakdance.blockyanim",
   "Icon": "Icons/Emotes/Pillow_Breakdance.png",
   "IsLooping": true,
   "HideItemInHand": true

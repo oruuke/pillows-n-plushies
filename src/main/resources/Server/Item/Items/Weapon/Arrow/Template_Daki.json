@@ -27,7 +27,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 32
+              "Force": 16
             }
           },
           "DamageCalculator": {
@@ -52,7 +52,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 32
+              "Force": 16
             }
           },
           "DamageCalculator": {
@@ -77,7 +77,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 32
+              "Force": 16
             }
           },
           "DamageCalculator": {
@@ -113,7 +113,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 64
+              "Force": 32
             }
           },
           "DamageCalculator": {
@@ -149,7 +149,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 64
+              "Force": 32
             }
           },
           "DamageCalculator": {
@@ -185,7 +185,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 64
+              "Force": 32
             }
           },
           "DamageCalculator": {
@@ -224,7 +224,7 @@
             "WorldSoundEventId": "SFX_Mace_T1_Impact",
             "LocalSoundEventId": "SFX_Mace_T1_Impact",
             "Knockback": {
-              "Force": 64
+              "Force": 32
             }
           },
           "DamageCalculator": {

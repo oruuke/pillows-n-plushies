@@ -4,8 +4,8 @@
     "Name": "evo pillow",
     "Description": "pillow.items.Blank_Body_Pillow.description"
   },
-  "Quality": "Developer",
-  "Icon": "Icons/ItemsGenerated/Blank_Body_Pillow.png",
+  "Quality": "Common",
+  "Icon": "Icons/ItemsGenerated/Evo_Body_Pillow.png",
   "Texture": "Items/Blocks/Pillows/Evo_Body_Pillow.png",
   "Model": "Items/Blocks/Pillows/Body_Pillow_New.blockymodel",
   "BlockType": {
@@ -50,7 +50,7 @@
     "BlockParticleSetId": "Dust"
   },
   "IconProperties": {
-    "Scale": 1.4,
+    "Scale": 1.399999976158142,
     "Rotation": [
       178,
       72,

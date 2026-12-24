@@ -33,6 +33,10 @@
               "Weight": 1
             },
             {
+              "Id": "Hex_Ale_Plush",
+              "Weight": 1
+            },
+            {
               "Id": "Hex_Heru_Plush",
               "Weight": 1
             },
@@ -46,6 +50,14 @@
             },
             {
               "Id": "Hex_MelodicAlbuild_Plush",
+              "Weight": 1
+            },
+            {
+              "Id": "Hex_OtterAlbuild_Plush",
+              "Weight": 1
+            },
+            {
+              "Id": "Hex_SlothSimon_Plush",
               "Weight": 1
             },
             {

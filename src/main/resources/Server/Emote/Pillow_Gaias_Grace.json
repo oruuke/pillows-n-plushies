@@ -1,0 +1,18 @@
+{
+  "Id": "Pillow_Gaias_Grace",
+  "Name": "Gaia's Grace",
+  "Animation": "Characters/Animations/Emote/Pillow_Gaias_Grace.blockyanim",
+  "Icon": "Icons/Emotes/Pillow_Pray.png",
+  "IsLooping": false,
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Cushion_Emote",
+      "AttachmentPoint": "Back-Attachment"
+    },
+    {
+      "ItemId": "Gaia_Plush_Emote",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
+}

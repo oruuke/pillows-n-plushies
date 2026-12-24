@@ -84,8 +84,17 @@ Oruuke_Plush.description = <color is="#b55088"><b>plushie posting pillowmaxxer</
 MelodicAlbuild_Plush.name = melodicalbuild plushie
 MelodicAlbuild_Plush.description = <color is="#b55088"><b>just another programmer...</b></color> \n<color is="#99cccc">@MelodicAlbuild</color>
 
+OtterAlbuild_Plush.name = otteralbuild plushie
+OtterAlbuild_Plush.description = <color is="#b55088"><b>just another otter...</b></color> \n<color is="#99cccc">@MelodicAlbuild</color>
+
+SlothSimon_Plush.name = simon plushie
+SlothSimon_Plush.description = <color is="#b55088"><b>having fun working on hytale</b></color> \n<color is="#99cccc">@Simon_Hypixel</color>
+
 Gindew_Plush.name = gindew fumo plushie
 Gindew_Plush.description = <color is="#b55088"><b>who is this HANDSOME hytale plushie?</b></color> \n<color is="#99cccc">@RedGindew</color>
+
+Ale_Plush.name = pseudo elephant fumo plushie
+Ale_Plush.description = <color is="#b55088"><b>sharing our learning and exploration with the world!</b></color> \n<color is="#99cccc">@Pseudo_Elephant</color>
 
 
 # ==== furniture ====

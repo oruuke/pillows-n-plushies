@@ -1,0 +1,8 @@
+{
+  "Id": "Pillow_Joshiraku_Dance",
+  "Name": "Joshiraku Dance",
+  "Animation": "Characters/Animations/Emote/Pillow_Joshiraku_Dance.blockyanim",
+  "Icon": "Icons/Emotes/Pillow_Breakdance.png",
+  "IsLooping": true,
+  "HideItemInHand": true
+}

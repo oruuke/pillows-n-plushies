@@ -1446,6 +1446,85 @@
       "shapeStretch": [],
       "shapeVisible": [],
       "shapeUvOffset": []
+    },
+    "Plushie-Pelvis": {
+      "position": [
+        {
+          "time": 0,
+          "delta": {"x": 0, "y": 29, "z": 85},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 3,
+          "delta": {"x": 8.13, "y": 42.46, "z": 75.2},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 6,
+          "delta": {"x": 11.11, "y": 66, "z": 60},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 9,
+          "delta": {"x": 20, "y": 38, "z": 40},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 21,
+          "delta": {"x": 16.25, "y": 212.31, "z": 48.44},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 36,
+          "delta": {"x": 13.84, "y": 265.65, "z": 61.87},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 48,
+          "delta": {"x": 7.26, "y": 212.35, "z": 69.68},
+          "interpolationType": "linear"
+        }
+      ],
+      "orientation": [
+        {
+          "time": 0,
+          "delta": {"x": -0.01342, "y": 0.91046, "z": -0.38386, "w": -0.15344},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 6,
+          "delta": {"x": -0.23283, "y": -0.81557, "z": 0.29987, "w": 0.4367},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 9,
+          "delta": {"x": -0.40524, "y": -0.64608, "z": 0.1979, "w": 0.61579},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 21,
+          "delta": {"x": -0.29875, "y": 0.41239, "z": -0.28908, "w": 0.81063},
+          "interpolationType": "smooth"
+        },
+        {
+          "time": 36,
+          "delta": {"x": -0.17234, "y": -0.89129, "z": 0.39404, "w": 0.14369},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 48,
+          "delta": {"x": -0.41427, "y": -0.09122, "z": -0.02746, "w": 0.90516},
+          "interpolationType": "linear"
+        },
+        {
+          "time": 60,
+          "delta": {"x": -0.08455, "y": 0.91852, "z": -0.33282, "w": 0.19598},
+          "interpolationType": "linear"
+        }
+      ],
+      "shapeStretch": [],
+      "shapeVisible": [],
+      "shapeUvOffset": []
     }
   }
 }

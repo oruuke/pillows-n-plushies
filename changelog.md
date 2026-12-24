@@ -2,3 +2,4 @@
 - Added hexcode v0.12.X support
 
 - added gindew plushie
+- new emotes and emote attachments!

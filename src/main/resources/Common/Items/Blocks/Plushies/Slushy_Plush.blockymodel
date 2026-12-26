@@ -745,7 +745,7 @@
                                 "angle": 0
                               },
                               "top": {
-                                "offset": {"x": 70, "y": 82},
+                                "offset": {"x": 48, "y": 82},
                                 "mirror": {"x": true, "y": true},
                                 "angle": 0
                               },
@@ -1256,8 +1256,8 @@
                               },
                               "bottom": {
                                 "offset": {"x": 92, "y": 54},
-                                "mirror": {"x": false, "y": false},
-                                "angle": 90
+                                "mirror": {"x": true, "y": true},
+                                "angle": 270
                               }
                             },
                             "unwrapMode": "custom",

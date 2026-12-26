@@ -1,0 +1,10 @@
+{
+  "$Requires": "com.gaiagauntlet.gauntlet:Gauntlet",
+  "HideItemInHand": true,
+  "ItemAttachments": [
+    {
+      "ItemId": "Gaia_Body_Pillow",
+      "AttachmentPoint": "R-Attachment"
+    }
+  ]
+}
